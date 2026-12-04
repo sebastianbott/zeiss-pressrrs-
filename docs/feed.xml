@@ -5,7 +5,17 @@
     <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases.html</link>
     <description>Automatisch erzeugter RSS-Feed aus den ZEISS Pressemitteilungen.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:41:22 +0000</lastBuildDate>
+    <item>
+      <title>ZEISS Primovert 3 brings three-channel fluorescence to routine cell culture</title>
+      <link>https://www.zeiss.com/microscopy/en/about-us/newsroom/press-releases/2026/primovert-3.html</link>
+      <guid isPermaLink="false">8eea61a7652051791adc490dd132024272200e63</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Discover ZEISS Primovert 3, an inverted microscope offering three-channel fluorescence imaging, intuitive operation and digital documentation for cell culture labs.</description>
+      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/microscopy/primovert-3_bino-trino_grid.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/microscopy/primovert-3_bino-trino_grid.jpg"/>
+      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/microscopy/primovert-3_bino-trino_grid.jpg" medium="image"/>
+    </item>
     <item>
       <title>ZEISS Blockwise Automates Electron Microscopy Workflows</title>
       <link>https://www.zeiss.com/metrology/en/about-us/newsroom/2026/sem-workflow-automation.html</link>
@@ -115,16 +125,6 @@
       <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-ct-lucia-621p-frontal-image_prev.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-ct-lucia-621p-frontal-image_prev.jpg"/>
       <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-ct-lucia-621p-frontal-image_prev.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>ZEISS strengthens advanced packaging portfolio with solutions for inline X-ray inspection and wafer warpage correction</title>
-      <link>https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/semicon-west.html</link>
-      <guid isPermaLink="false">eb52b9c56a584b5b78afc28aa07841176ca82c36</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <description>ZEISS presents solutions for inline 3D X-ray inspection and wafer shape control at SEMICON West for advanced semiconductor manufacturing.</description>
-      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/semiconductor-manufacturing-technology/zeiss-nlx_prev.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/semiconductor-manufacturing-technology/zeiss-nlx_prev.jpg"/>
-      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/semiconductor-manufacturing-technology/zeiss-nlx_prev.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
