@@ -5,7 +5,17 @@
     <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases.html</link>
     <description>Automatisch erzeugter RSS-Feed aus den ZEISS Pressemitteilungen.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:41:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:17:54 +0000</lastBuildDate>
+    <item>
+      <title>Carl Zeiss Meditec closes fiscal year 2025/26 with revenue of €2,174.8m and adjusted EBITA margin of 8.1%</title>
+      <link>https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/annual-report.html</link>
+      <guid isPermaLink="false">9ff0be0ea966adf3f8f1c8076bce448800e2a9a5</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Carl Zeiss Meditec generated revenue of €2,174.8m in fiscal year 2025/26 (prior year: €2,227.6m). This represents a decline of -2.4% (adjusted for currency effects:  0.7%). Adjusted operating profit (EBITA) amounted to €177.0m (prior year: €259.3m); the adjusted EBITA margin was 8.1% (prior year: 11.6%). Reported EBITA amounted to  €72.1m (prior year: €257.7m) and was impacted in particular by an impairment of goodwill in the Ophthalmology SBU and by other non-recurring effects. The order backlog at the end of the fiscal year amounted to €372.3m (prior year: €379.6m).</description>
+      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss_med_standort_jena.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss_med_standort_jena.jpg"/>
+      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss_med_standort_jena.jpg" medium="image"/>
+    </item>
     <item>
       <title>ZEISS Primovert 3 brings three-channel fluorescence to routine cell culture</title>
       <link>https://www.zeiss.com/microscopy/en/about-us/newsroom/press-releases/2026/primovert-3.html</link>
@@ -115,16 +125,6 @@
       <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/carl-zeiss-meditec-ag-jena.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/carl-zeiss-meditec-ag-jena.jpg"/>
       <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/carl-zeiss-meditec-ag-jena.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>ZEISS announces availability of CT LUCIA 621P in Japan, expanding its broad ZEISS Cataract Workflow</title>
-      <link>https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/ct-lucia-621p-japan.html</link>
-      <guid isPermaLink="false">4f9fc5d53278814136ba6ca6845676667279cc28</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <description>ZEISS CT LUCIA 621P is now available in Japan, expanding the Cataract Workflow with a monofocal IOL designed to support stability and consistent visual outcomes.</description>
-      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-ct-lucia-621p-frontal-image_prev.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-ct-lucia-621p-frontal-image_prev.jpg"/>
-      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-ct-lucia-621p-frontal-image_prev.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
