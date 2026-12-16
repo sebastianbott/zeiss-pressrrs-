@@ -5,7 +5,27 @@
     <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases.html</link>
     <description>Automatisch erzeugter RSS-Feed aus den ZEISS Pressemitteilungen.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:13:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:04:11 +0000</lastBuildDate>
+    <item>
+      <title>ZEISS strengthens innovation ecosystem through partnership with European scale-up program</title>
+      <link>https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/innovation-ecosystem.html</link>
+      <guid isPermaLink="false">94b9b485d2e00a5aa2c0134729b7fe6b5505e02c</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ZEISS SMT is expanding its network of European deep-tech startups and gaining insights into new technological approaches</description>
+      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/people/ignite-next-kickoff-week-munich_prev.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/people/ignite-next-kickoff-week-munich_prev.jpg"/>
+      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/people/ignite-next-kickoff-week-munich_prev.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>AROBS acquires ZEISS Digital Innovation</title>
+      <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/arobs-acquires-zeiss-digital-innovation.html</link>
+      <guid isPermaLink="false">5d3f0e9dd44f889e04679613a8f4500e207e3f5f</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ZEISS Digital Innovation is set to join AROBS Group, bringing together complementary software engineering capabilities and strengthening digital services across Europe.</description>
+      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/locations-forum-museum/locations/zeiss_tor.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/locations-forum-museum/locations/zeiss_tor.jpg"/>
+      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/locations-forum-museum/locations/zeiss_tor.jpg" medium="image"/>
+    </item>
     <item>
       <title>Carl Zeiss Meditec closes fiscal year 2025/26 with revenue of €2,174.8m and adjusted EBITA margin of 8.1%</title>
       <link>https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/annual-report.html</link>
@@ -105,26 +125,6 @@
       <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/zeiss-backs-illumion-s-technology_prev.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/zeiss-backs-illumion-s-technology_prev.jpg"/>
       <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/zeiss-backs-illumion-s-technology_prev.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Sapporo Hakuyo-kai Hospital Certified as a “ZEISS Reference Center”</title>
-      <link>https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/neurosurgery-training-hub.html</link>
-      <guid isPermaLink="false">eb03aebee7b8e4781ea1453fd60978d96f667a57</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Sapporo Hakuyo-kai Hospital joins the ZEISS Reference Center network, creating a hub for practical surgical microscopy education and next-generation neurosurgeon training.</description>
-      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-reference-center-sapporo-japan_prev.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-reference-center-sapporo-japan_prev.jpg"/>
-      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/zeiss-reference-center-sapporo-japan_prev.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Bronwyn Brophy O’Connor to become CEO of Carl Zeiss Meditec Group in December 2026</title>
-      <link>https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/start-date-bronwyn-brophy-oconnor.html</link>
-      <guid isPermaLink="false">b5a0b4b333daedd74f4574f5d67da3819a134651</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <description>International medtech executive brings extensive experience in customer-focused innovation and business transformation.</description>
-      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/carl-zeiss-meditec-ag-jena.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/carl-zeiss-meditec-ag-jena.jpg"/>
-      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/medical-technology/carl-zeiss-meditec-ag-jena.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
