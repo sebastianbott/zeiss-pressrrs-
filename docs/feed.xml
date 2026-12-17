@@ -5,7 +5,17 @@
     <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases.html</link>
     <description>Automatisch erzeugter RSS-Feed aus den ZEISS Pressemitteilungen.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:52:24 +0000</lastBuildDate>
+    <item>
+      <title>Solid overall business performance and a clear focus on long-term competitiveness</title>
+      <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/end-of-year.html</link>
+      <guid isPermaLink="false">a531c95f2a6985de87f3170214e65c4d1a89aa62</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The ZEISS Group reports 10% revenue growth to 13.067 billion euros and a 34% increase in EBIT, with a clear focus on competitiveness and future innovation.</description>
+      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/locations-forum-museum/locations/zeiss_logo_display.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/locations-forum-museum/locations/zeiss_logo_display.jpg"/>
+      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/locations-forum-museum/locations/zeiss_logo_display.jpg" medium="image"/>
+    </item>
     <item>
       <title>ZEISS strengthens innovation ecosystem through partnership with European scale-up program</title>
       <link>https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/innovation-ecosystem.html</link>
@@ -115,16 +125,6 @@
       <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/pno/zeiss_aura_prev.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/pno/zeiss_aura_prev.jpg"/>
       <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/pno/zeiss_aura_prev.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>ZEISS invests in Illumion to support next-generation battery imaging technology</title>
-      <link>https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/battery-imaging-illumion.html</link>
-      <guid isPermaLink="false">847d4c44da1a3f577977b2b270a268719a3c9423</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <description>ZEISS Ventures invests in Illumion’s battery imaging technology, helping advance real-time particle analysis and tools for battery research and development.</description>
-      <enclosure url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/zeiss-backs-illumion-s-technology_prev.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/zeiss-backs-illumion-s-technology_prev.jpg"/>
-      <media:content url="https://www.zeiss.com/content/dam/newsroom/pressphotos/products/zeiss-backs-illumion-s-technology_prev.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
